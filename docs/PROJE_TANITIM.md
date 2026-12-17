@@ -1,7 +1,7 @@
 # Proje Tanıtım Dokümanı
 
 **Proje:** TaskFlow - Görev ve Proje Yönetim Sistemi API
-**Hazırlayan:** [FurkanCan26](https://github.com/FurkanCan26)
+**Hazırlayan:** Furkan Can
 **Eğitim:** Node.js ile Backend Programlama, 2026
 
 ## Amaç
